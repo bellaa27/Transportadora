@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Rastrear Entrega</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #f4fdf4;
+    }
+
+    header {
+      background-color: #0057b7; /* Azul */
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+    main {
+      padding: 30px;
+      text-align: center;
+    }
+
+    h2 {
+      color: #0057b7;
+    }
+
+    form {
+      background-color: #ffdd00; /* Amarelo */
+      padding: 20px;
+      border-radius: 10px;
+      display: inline-block;
+    }
+
+    input[type="text"] {
+      padding: 10px;
+      width: 250px;
+      border: none;
+      border-radius: 5px;
+      margin-bottom: 15px;
+    }
+
+    input[type="submit"] {
+      background-color: #32cd32; /* Verde */
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 5px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    input[type="submit"]:hover {
+      background-color: #28a428;
+    }
+
+    footer {
+      background-color: #0057b7;
+      color: white;
+      text-align: center;
+      padding: 10px;
+      position: fixed;
+      bottom: 0;
+      width: 100%;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Rastreamento de Entrega</h1>
+    <p>Acompanhe seu pedido com segurança</p>
+  </header>
+
+  <main>
+    <h2>Digite o código de rastreio</h2>
+    <form action="#" method="post">
+      <input type="text" name="codigo" placeholder="Ex: BR123456789" required>
+      <br>
+      <input type="submit" value="Rastrear">
+    </form>
+  </main>
+  <a href="serviço.html">← Voltar para a área de serviços</a>
+
+  <footer>
+    &copy; 2025 Transportadora Brasil. Todos os direitos reservados.
+  </footer>
+
+</body>
+</html>
